@@ -76,14 +76,14 @@ Once a feature is completed:
 ## Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/AderogbaAdedamola/ATM-Simulation-Pythoring-with-d-Elites-.git>
 ```
 
-Move into the project folder:
+<!-- Move into the project folder:
 
 ```bash
 cd atm-project
-```
+``` -->
 
 ---
 
